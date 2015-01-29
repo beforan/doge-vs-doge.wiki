@@ -1,4 +1,4 @@
-# Doge vs Doge development roadmap
+# Development roadmap
 
 These notes are copied from the DvD page on hackpad, so to be more appropriately kept in the same place as the DvD codebase!
 
