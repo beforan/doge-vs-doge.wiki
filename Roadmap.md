@@ -25,3 +25,6 @@ But beyond the below I wouldn't bother doing any more (e.g. the traps stuff, cba
   - [ ] Easy: always tries to fight to the death in the same room, always picks a random furniture to check for items
   - [ ] Medium: runs away when super low? checks all furniture in a room at a time but doesn't remember which rooms checked.
     [ ] Hard: runs away when losing fights, systematically checks and remembers furniture and re-checks old furniture after either player's death.
+- [ ] Replace TileMap rendering with filled Meshes to see if it's faster than spritebatched quads?
+  - Basically, generate the mesh for each colour ahead of time (like we do with the spritebatch image, but should be faster, I think?)
+  - Then instantiate the appropriate coloured mesh a bunch, instead of drawing a bunch of textured quads from the spritebatch.
